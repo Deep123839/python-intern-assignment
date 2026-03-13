@@ -1,0 +1,11 @@
+A Balance Sheet provides a snapshot of a company's financial position at a specific point in time.
+
+It includes three main components:
+- Assets
+- Liabilities
+- Equity
+
+Formula:
+Assets = Liabilities + Equity
+
+Balance sheets help assess financial stability.

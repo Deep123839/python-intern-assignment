@@ -1,0 +1,12 @@
+A Profit and Loss Statement (P&L) shows the financial performance of a business over a period of time.
+
+It includes:
+- Revenue
+- Cost of Goods Sold (COGS)
+- Operating expenses
+- Net profit or loss
+
+Formula:
+Profit = Revenue - Expenses
+
+Businesses use P&L statements to evaluate profitability.

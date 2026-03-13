@@ -1,0 +1,11 @@
+An invoice is a document issued by a seller to a buyer that lists goods or services provided and the amount due.
+
+Key components of an invoice:
+- Invoice number
+- Date of issue
+- Customer details
+- Item description
+- Quantity and price
+- Total amount
+
+Invoices help track payments and maintain financial records.
